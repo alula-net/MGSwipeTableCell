@@ -21,9 +21,7 @@ let package = Package(
             exclude: [
                 "Info.plist",
             ],
-            linkerSettings: [
-                .linkedFramework("UIKit"),
-            ]
+            publicHeadersPath: "."
         ),
     ]
 )
